@@ -33,7 +33,7 @@ const translations = {
     recipientName: 'Recipient Name',
     recipientWallet: 'Recipient Wallet Address',
     benefits: {
-      title: 'Why Choose Paydar Remittance?',
+      title: 'Why Choose Blinkpay Remittance?',
       list: [
         {
           icon: Zap,

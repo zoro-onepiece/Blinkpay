@@ -34,7 +34,7 @@ const translations = {
       secondary: 'Learn More',
     },
     features: {
-      title: 'Why Choose Paydar?',
+      title: 'Why Choose Blinkpay?',
       subtitle: 'Built on Solana for speed, security, and scalability',
       list: [
         {

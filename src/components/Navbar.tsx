@@ -5,7 +5,7 @@ import { useState } from 'react';
 import { Sheet, SheetContent, SheetTrigger } from './ui/sheet';
 import { useWallet } from '../hooks/useWallet';
 import { Badge } from './ui/badge';
-import paydarLogo from '../assets/paydar-logo-hd.png';
+import blinkpayLogo from '../assets/image.png';
 
 interface NavbarProps {
   language: Language;
@@ -15,7 +15,7 @@ interface NavbarProps {
 
 const translations = {
   en: {
-    brand: 'Paydar',
+    brand: 'Blinkpay',
     tagline: 'PKRC Token',
     dashboard: 'Dashboard',
     merchant: 'Merchant',
@@ -26,7 +26,7 @@ const translations = {
     disconnect: 'Disconnect',
   },
   ur: {
-    brand: 'پیدار',
+    brand: 'Blinkpay',
     tagline: 'پی کے آر سی ٹوکن',
     dashboard: 'ڈیش بورڈ',
     merchant: 'تاجر',
@@ -109,9 +109,9 @@ export function Navbar({
           {/* Logo */}
           <div className="flex items-center gap-3">
             <img 
-              src={paydarLogo} 
-              alt="Paydar Logo" 
-              className="h-10 sm:h-12 w-auto cursor-pointer hover:opacity-80 transition-opacity"
+              src={blinkpayLogo} 
+              alt="Blinkpay Logo" 
+              className="h-16 sm:h-24 w-auto cursor-pointer hover:opacity-80 transition-opacity"
               onClick={() => onNavigate('landing')}
             />
           </div>
